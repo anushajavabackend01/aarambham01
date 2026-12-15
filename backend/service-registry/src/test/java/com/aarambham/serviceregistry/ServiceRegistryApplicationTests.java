@@ -1,4 +1,4 @@
-package com.boutiquehub.serviceregistry;
+package com.aarambham.serviceregistry;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
